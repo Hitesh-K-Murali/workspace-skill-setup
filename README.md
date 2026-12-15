@@ -2,6 +2,8 @@
 
 One design → develop → test → validate system for every project under `C:/Users/hibub/workspace/`, built from [mattpocock/skills](https://github.com/mattpocock/skills) and customised for this workspace (see `UPSTREAM.md` for what changed and why).
 
+Versioned in the private GitHub repository `Hitesh-K-Murali/workspace-skill-setup`, checked out at `C:/Users/hibub/workspace/_kit`. Every skill in `~/.claude/skills` is a link into `skills/` here, so committing here backs up the skills Claude actually uses. (`Hitesh-K-Murali/claude-backup` is a separate, older snapshot of a retired machine's Claude setup.)
+
 Small, composable skills that hand control to you rather than owning the process: you choose the flow, the skills hold the discipline, and gates decide when a stage is done.
 
 ## How it reaches every project
